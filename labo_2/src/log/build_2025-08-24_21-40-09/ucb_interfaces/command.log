@@ -1,0 +1,2 @@
+Invoking command in '/home/hector/matrix_ws/src/build/ucb_interfaces': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hector/matrix_ws/src -DCMAKE_INSTALL_PREFIX=/home/hector/matrix_ws/src/install/ucb_interfaces
+Invoked command in '/home/hector/matrix_ws/src/build/ucb_interfaces' returned '1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hector/matrix_ws/src -DCMAKE_INSTALL_PREFIX=/home/hector/matrix_ws/src/install/ucb_interfaces

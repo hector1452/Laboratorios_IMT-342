@@ -1,0 +1,18 @@
+[0.187s] Invoking command in '/home/hector/matrix_ws/src/build/tutorial_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hector/matrix_ws/src/ucb_interfaces -DCMAKE_INSTALL_PREFIX=/home/hector/matrix_ws/src/install/tutorial_interfaces
+[0.209s] -- Found ament_cmake: 2.7.3 (/opt/ros/kilted/share/ament_cmake/cmake)
+[0.333s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.442s] -- Found rosidl_default_generators: 1.7.1 (/opt/ros/kilted/share/rosidl_default_generators/cmake)
+[0.448s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.501s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.548s] -- Found rosidl_adapter: 4.9.5 (/opt/ros/kilted/share/rosidl_adapter/cmake)
+[0.856s] [31mCMake Error at /opt/ros/kilted/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:53 (message):
+[0.856s]   ament_package_xml() package name 'tutorial_interfaces' in '/package.xml'
+[0.856s]   does not match current PROJECT_NAME 'ucb_interfaces'.  You must call
+[0.856s]   project() with the same package name before.
+[0.856s] Call Stack (most recent call first):
+[0.856s]   /opt/ros/kilted/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:220 (ament_package_xml)
+[0.856s]   CMakeLists.txt:9 (rosidl_generate_interfaces)
+[0.856s] 
+[0.856s] [0m
+[0.856s] -- Configuring incomplete, errors occurred!
+[0.863s] Invoked command in '/home/hector/matrix_ws/src/build/tutorial_interfaces' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hector/matrix_ws/src/ucb_interfaces -DCMAKE_INSTALL_PREFIX=/home/hector/matrix_ws/src/install/tutorial_interfaces

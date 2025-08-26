@@ -1,0 +1,20 @@
+[0.152s] Invoking command in '/home/hector/matrix_ws/src/build/tutorial_interfaces': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hector/matrix_ws/src/ucb_interfaces -DCMAKE_INSTALL_PREFIX=/home/hector/matrix_ws/src/install/tutorial_interfaces
+[0.172s] [31mCMake Error at CMakeLists.txt:5 (find_package):
+[0.172s]   By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project
+[0.172s]   has asked CMake to find a package configuration file provided by
+[0.172s]   "ament_cmake", but CMake did not find one.
+[0.172s] 
+[0.172s]   Could not find a package configuration file provided by "ament_cmake" with
+[0.173s]   any of the following names:
+[0.173s] 
+[0.173s]     ament_cmakeConfig.cmake
+[0.173s]     ament_cmake-config.cmake
+[0.173s] 
+[0.173s]   Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set
+[0.173s]   "ament_cmake_DIR" to a directory containing one of the above files.  If
+[0.173s]   "ament_cmake" provides a separate development package or SDK, be sure it
+[0.173s]   has been installed.
+[0.173s] 
+[0.173s] [0m
+[0.173s] -- Configuring incomplete, errors occurred!
+[0.174s] Invoked command in '/home/hector/matrix_ws/src/build/tutorial_interfaces' returned '1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hector/matrix_ws/src/ucb_interfaces -DCMAKE_INSTALL_PREFIX=/home/hector/matrix_ws/src/install/tutorial_interfaces

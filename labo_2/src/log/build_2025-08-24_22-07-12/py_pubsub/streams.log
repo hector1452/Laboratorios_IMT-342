@@ -1,0 +1,36 @@
+[0.759s] Invoking command in '/home/hector/matrix_ws/src/rotations_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/hector/matrix_ws/src/build/py_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hector/matrix_ws/src/install/py_pubsub/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/py_pubsub build --build-base /home/hector/matrix_ws/src/build/py_pubsub/build install --record /home/hector/matrix_ws/src/build/py_pubsub/install.log --single-version-externally-managed install_data
+[1.012s] running egg_info
+[1.012s] creating ../build/py_pubsub/py_pubsub.egg-info
+[1.031s] writing ../build/py_pubsub/py_pubsub.egg-info/PKG-INFO
+[1.032s] writing dependency_links to ../build/py_pubsub/py_pubsub.egg-info/dependency_links.txt
+[1.032s] writing requirements to ../build/py_pubsub/py_pubsub.egg-info/requires.txt
+[1.032s] writing top-level names to ../build/py_pubsub/py_pubsub.egg-info/top_level.txt
+[1.032s] writing manifest file '../build/py_pubsub/py_pubsub.egg-info/SOURCES.txt'
+[1.072s] reading manifest file '../build/py_pubsub/py_pubsub.egg-info/SOURCES.txt'
+[1.072s] adding license file 'LICENSE'
+[1.073s] writing manifest file '../build/py_pubsub/py_pubsub.egg-info/SOURCES.txt'
+[1.073s] running build
+[1.073s] running build_py
+[1.073s] creating /home/hector/matrix_ws/src/build/py_pubsub/build
+[1.073s] creating /home/hector/matrix_ws/src/build/py_pubsub/build/lib
+[1.073s] creating /home/hector/matrix_ws/src/build/py_pubsub/build/lib/rotations_pkg
+[1.073s] copying rotations_pkg/__init__.py -> /home/hector/matrix_ws/src/build/py_pubsub/build/lib/rotations_pkg
+[1.074s] copying rotations_pkg/client_angles.py -> /home/hector/matrix_ws/src/build/py_pubsub/build/lib/rotations_pkg
+[1.074s] copying rotations_pkg/server_angle.py -> /home/hector/matrix_ws/src/build/py_pubsub/build/lib/rotations_pkg
+[1.074s] copying rotations_pkg/pub.py -> /home/hector/matrix_ws/src/build/py_pubsub/build/lib/rotations_pkg
+[1.074s] running install
+[1.079s] running install_lib
+[1.099s] creating /home/hector/matrix_ws/src/install/py_pubsub/lib/python3.12/site-packages/rotations_pkg
+[1.099s] copying /home/hector/matrix_ws/src/build/py_pubsub/build/lib/rotations_pkg/__init__.py -> /home/hector/matrix_ws/src/install/py_pubsub/lib/python3.12/site-packages/rotations_pkg
+[1.100s] copying /home/hector/matrix_ws/src/build/py_pubsub/build/lib/rotations_pkg/client_angles.py -> /home/hector/matrix_ws/src/install/py_pubsub/lib/python3.12/site-packages/rotations_pkg
+[1.100s] copying /home/hector/matrix_ws/src/build/py_pubsub/build/lib/rotations_pkg/server_angle.py -> /home/hector/matrix_ws/src/install/py_pubsub/lib/python3.12/site-packages/rotations_pkg
+[1.100s] copying /home/hector/matrix_ws/src/build/py_pubsub/build/lib/rotations_pkg/pub.py -> /home/hector/matrix_ws/src/install/py_pubsub/lib/python3.12/site-packages/rotations_pkg
+[1.100s] byte-compiling /home/hector/matrix_ws/src/install/py_pubsub/lib/python3.12/site-packages/rotations_pkg/__init__.py to __init__.cpython-312.pyc
+[1.100s] byte-compiling /home/hector/matrix_ws/src/install/py_pubsub/lib/python3.12/site-packages/rotations_pkg/client_angles.py to client_angles.cpython-312.pyc
+[1.101s] byte-compiling /home/hector/matrix_ws/src/install/py_pubsub/lib/python3.12/site-packages/rotations_pkg/server_angle.py to server_angle.cpython-312.pyc
+[1.101s] byte-compiling /home/hector/matrix_ws/src/install/py_pubsub/lib/python3.12/site-packages/rotations_pkg/pub.py to pub.cpython-312.pyc
+[1.102s] running install_data
+[1.102s] creating /home/hector/matrix_ws/src/install/py_pubsub/share/ament_index
+[1.102s] creating /home/hector/matrix_ws/src/install/py_pubsub/share/ament_index/resource_index
+[1.102s] creating /home/hector/matrix_ws/src/install/py_pubsub/share/ament_index/resource_index/packages
+[1.102s] error: can't copy 'resource/py_pubsub': doesn't exist or not a regular file
